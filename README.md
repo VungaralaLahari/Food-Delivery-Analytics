@@ -155,10 +155,8 @@ Food_Delivery/
 |   |-- 03_Operational_and_Customer_Analysis.sql
 |   `-- 04_Financial_and_Refund_Analysis.sql
 |-- README.md
-|-- Business_Insights_and_Client_Recommendations.docx
-|-- Business_Insights_and_Client_Recommendations.pdf
-|-- Food_Delivery_Analytics_Complete_Project_Learning_Guide.docx
-`-- Food_Delivery_Analytics_Complete_Project_Learning_Guide.pdf
+|-- Business_Insights_and_Client_Recommendations.md
+
 ```
 
 ---
@@ -488,6 +486,4 @@ The platform's headline delay rate is about 9.5%, and the result is stable wheth
 
 The recommended next step is not a single big intervention. It is a sequence: fix the definitions, protect the distance-aware ETA, build a refund triage process, run a peak-hour staffing pilot, and collect the missing cost, partner and reason data needed to prove financial impact.
 
----
 
-*Amounts are shown in dataset units. The source repository README uses a currency label, but the CSV itself has no currency field, so no currency symbol is used in calculations. No refund amount, delivery cost or compensation cost is invented.*
